@@ -43,3 +43,5 @@ next-env.d.ts
 
 # custom files/folder
 _architecture
+
+.vercel
